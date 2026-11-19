@@ -1,0 +1,14 @@
+{
+  "name": "second-brain",
+  "version": "0.1.0",
+  "description": "Set up a second brain your agents can work from: one home folder with a map to everything else, structured so agents find their way.",
+  "author": {
+    "name": "Robert Sinke",
+    "url": "https://github.com/robertsinke"
+  },
+  "homepage": "https://github.com/robertsinke/second-brain",
+  "repository": "https://github.com/robertsinke/second-brain",
+  "license": "MIT",
+  "keywords": ["second-brain", "home-repo", "context", "knowledge", "agents"],
+  "dependencies": ["icm-architect"]
+}
