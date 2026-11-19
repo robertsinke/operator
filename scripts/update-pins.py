@@ -48,15 +48,16 @@ def main():
     changes = []
     for entry in market["plugins"]:
         src = entry["source"]
-        if not isinstance(src, dict) or src.get("source") != "github" or "sha" not in src:
+        if not isinstance(src, dict) or src.get("source") not in ("github", "git-subdir") or "sha" not in src:
             continue
+        repo = src.get("repo") or src["url"].removeprefix("https://github.com/").removesuffix(".git")
         if only and entry["name"] not in only:
             continue
-        new = upstream_sha(src["repo"], src.get("ref"))
+        new = upstream_sha(repo, src.get("ref"))
         if new == src["sha"]:
             print(f"{entry['name']}: up to date ({new[:7]})")
             continue
-        compare = f"https://github.com/{src['repo']}/compare/{src['sha'][:12]}...{new[:12]}"
+        compare = f"https://github.com/{repo}/compare/{src['sha'][:12]}...{new[:12]}"
         print(f"{entry['name']}: {src['sha'][:7]} -> {new[:7]}  review: {compare}")
         changes.append((entry, new, compare))
 

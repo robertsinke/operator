@@ -1,55 +1,58 @@
-# second-brain
+# operator
 
-A Claude Code plugin for building a second brain that you and your agents work from: one home folder with a map to everything else, structured so agents find their way.
-
-## Install
-
-In Claude Code:
+A Claude Code marketplace for operators who work with agents. Add it once, then install the plugins you want.
 
 ```
-/plugin marketplace add robertsinke/second-brain
-/plugin install second-brain@second-brain
+/plugin marketplace add robertsinke/operator
 ```
 
-Then start a session in the folder that holds your projects and ask for a home repo, or run `/second-brain:setup-home-repo`.
+## Plugins
 
-## What you get
+### second-brain
 
-| Skill | What it does | By |
+A second brain you and your agents work from. Installing it installs everything below.
+
+```
+/plugin install second-brain@operator
+```
+
+Then start a session in the folder that holds your projects and run `/second-brain:setup-home-repo`.
+
+| Part | What it does | By |
 |---|---|---|
-| `setup-home-repo` | Sets up one home folder that every agent session starts in, with a map to your other projects. The agent inventories, asks you in rounds, and changes nothing until you approve. | [Matt Pocock](https://www.aihero.dev/the-home-repo-pattern), packaged as a skill. His setup prompt, unchanged. |
-| `icm-architect` | Turns a process, idea or body of knowledge into a workspace where the folder structure guides the agent. Installed automatically as a dependency. | [RinDig](https://github.com/RinDig/icm-architect) |
+| `setup-home-repo` | Sets up one home folder that every agent session starts in, with a map to your other projects. The agent inventories, asks you in rounds, and changes nothing until you approve. | [Matt Pocock](https://www.aihero.dev/the-home-repo-pattern), his setup prompt unchanged, packaged as a skill |
+| `icm-architect` | Turns a process, idea or body of knowledge into a workspace where the folder structure guides the agent. | [RinDig](https://github.com/RinDig/icm-architect) |
+| `task-management` | Markdown tasks with today, this-week and next-week views. | [Teresa Torres](https://github.com/ttorres33/task-management) |
+| `compound-knowledge` | Brainstorm, plan, review, execute and save what you learn, so the next cycle starts smarter. | [Every](https://github.com/EveryInc/compound-knowledge-plugin) |
+| `open-knowledge` | Skills for [OpenKnowledge](https://openknowledge.ai), the editor where you and your agents work on the same markdown files. Install the app from its site. | [Inkeep](https://github.com/inkeep/open-knowledge-skills) |
 
-## Recommended alongside it
+### Pick and choose
 
-Each is in this marketplace, pinned to a commit I have reviewed. Install the ones you want:
+Every part above is also its own plugin in this marketplace, if you want only some of them:
 
 ```
-/plugin install task-management@second-brain
-/plugin install compound-engineering@second-brain
-/plugin install open-knowledge@second-brain
+/plugin install icm-architect@operator
+/plugin install task-management@operator
+/plugin install compound-knowledge@operator
+/plugin install open-knowledge@operator
 ```
-
-- **[OpenKnowledge](https://openknowledge.ai)**: the editor where you and your agents work on the same markdown files. Install the app from its site; the `open-knowledge` plugin adds the skills that teach your agent to work in it.
-- **[task-management](https://github.com/ttorres33/task-management)** by Teresa Torres: markdown tasks with today, this-week and next-week views.
-- **[compound-engineering](https://github.com/EveryInc/compound-engineering-plugin)** by Every: brainstorm, plan, review, and compound what you learn into reusable knowledge.
 
 ## Updates
 
 Third-party plugins are pinned to exact commits, so nothing changes under you until I review it and publish a release.
 
-To receive releases, turn on auto-update for the `second-brain` marketplace under **Marketplaces** in `/plugin`, or update by hand:
+To receive releases, turn on auto-update for the `operator` marketplace under **Marketplaces** in `/plugin`, or update by hand:
 
 ```
-claude plugin marketplace update second-brain
+claude plugin marketplace update operator
 claude plugin update second-brain
 ```
 
 ## Maintaining (for me)
 
-1. `python3 scripts/update-pins.py` lists pins that are behind upstream, each with a compare link to review. A weekly GitHub Action does the same and opens a pull request.
-2. After review: `python3 scripts/update-pins.py --apply` (add `--only name` to move one pin) moves the pins, bumps the `second-brain` version and adds a CHANGELOG entry.
-3. `claude plugin validate .`, commit, push, then tag the release from `plugins/second-brain` with `claude plugin tag --push`.
+1. Every Monday a GitHub Action checks each pin against upstream and opens a pull request with a compare link per change. Run `python3 scripts/update-pins.py` to check by hand.
+2. Review the linked changes and merge. The pull request already moved the pins, bumped the `second-brain` version and added a CHANGELOG entry. By hand: `python3 scripts/update-pins.py --apply` (`--only name` moves one pin).
+3. Pull, run `claude plugin validate .`, then tag the release from `plugins/second-brain` with `claude plugin tag --push`.
 
 ## License
 

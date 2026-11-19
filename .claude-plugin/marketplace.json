@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "second-brain",
-  "description": "A second brain for you and your agents, plus the plugins I recommend alongside it. Every third-party plugin is pinned to a reviewed commit.",
+  "name": "operator",
+  "description": "Plugins for operators who work with agents. Every third-party plugin is pinned to a commit I have reviewed.",
   "owner": {
     "name": "Robert Sinke",
     "url": "https://github.com/robertsinke"
@@ -10,7 +10,7 @@
     {
       "name": "second-brain",
       "source": "./plugins/second-brain",
-      "description": "Set up one home folder with a map to everything else (setup-home-repo), and structure it so agents find their way (icm-architect).",
+      "description": "A second brain you and your agents work from: a home folder with a map to everything else, a workspace structure agents can navigate, tasks, compounding knowledge work, and OpenKnowledge skills.",
       "category": "productivity"
     },
     {
@@ -22,7 +22,7 @@
       },
       "strict": false,
       "skills": ["./"],
-      "description": "Design a process, idea or body of knowledge into a workspace where the folder structure guides the agent. By RinDig. Required by second-brain.",
+      "description": "Design a process, idea or body of knowledge into a workspace where the folder structure guides the agent. By RinDig.",
       "homepage": "https://github.com/RinDig/icm-architect",
       "license": "MIT",
       "category": "productivity"
@@ -34,20 +34,20 @@
         "repo": "ttorres33/task-management",
         "sha": "71952bb7d6af22b5fd2a643256e40364db56ba74"
       },
-      "description": "Recommended. Markdown tasks with today, this-week and next-week views. By Teresa Torres.",
+      "description": "Markdown tasks with today, this-week and next-week views. By Teresa Torres.",
       "homepage": "https://github.com/ttorres33/task-management",
       "category": "productivity"
     },
     {
-      "name": "compound-engineering",
+      "name": "compound-knowledge",
       "source": {
-        "source": "github",
-        "repo": "EveryInc/compound-engineering-plugin",
-        "sha": "8f7614639e7f3792a6f9337d8742a80a232bd596"
+        "source": "git-subdir",
+        "url": "https://github.com/EveryInc/compound-knowledge-plugin.git",
+        "path": "plugins/compound-knowledge",
+        "sha": "766942e9eaee5204adbfe180f1d0651ffecf2575"
       },
-      "description": "Recommended. Brainstorm, plan, review and compound what you learn into reusable knowledge. By Every.",
-      "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
-      "license": "MIT",
+      "description": "Brainstorm, plan, review, execute and save what you learn, so the next cycle starts smarter. By Every.",
+      "homepage": "https://github.com/EveryInc/compound-knowledge-plugin",
       "category": "productivity"
     },
     {
@@ -59,7 +59,7 @@
       },
       "strict": false,
       "skills": ["./skills/core/open-knowledge", "./skills/core/open-knowledge-discovery"],
-      "description": "Recommended. Skills for OpenKnowledge, the editor where you and your agents work on the same markdown files. By Inkeep.",
+      "description": "Skills for OpenKnowledge, the editor where you and your agents work on the same markdown files. By Inkeep.",
       "homepage": "https://openknowledge.ai",
       "license": "MIT",
       "category": "productivity"
