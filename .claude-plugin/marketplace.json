@@ -58,8 +58,12 @@
         "sha": "6f2713963010ac24d6cf5c17cfda4876eb73defd"
       },
       "strict": false,
-      "skills": ["./skills/core/open-knowledge", "./skills/core/open-knowledge-discovery"],
-      "description": "Skills for OpenKnowledge, the editor where you and your agents work on the same markdown files. By Inkeep.",
+      "skills": [
+        "./skills/core/open-knowledge",
+        "./skills/core/open-knowledge-discovery",
+        "./skills/starter-packs/okf-knowledge-base/okf-knowledge-base"
+      ],
+      "description": "Skills for OpenKnowledge, the editor where you and your agents work on the same markdown files, plus the Open Knowledge Format (OKF) skill. By Inkeep.",
       "homepage": "https://openknowledge.ai",
       "license": "MIT",
       "category": "productivity"

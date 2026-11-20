@@ -24,7 +24,7 @@ Then start a session in the folder that holds your projects and run `/second-bra
 | `icm-architect` | Turns a process, idea or body of knowledge into a workspace where the folder structure guides the agent. | [RinDig](https://github.com/RinDig/icm-architect) |
 | `task-management` | Markdown tasks with today, this-week and next-week views. | [Teresa Torres](https://github.com/ttorres33/task-management) |
 | `compound-knowledge` | Brainstorm, plan, review, execute and save what you learn, so the next cycle starts smarter. | [Every](https://github.com/EveryInc/compound-knowledge-plugin) |
-| `open-knowledge` | Skills for [OpenKnowledge](https://openknowledge.ai), the editor where you and your agents work on the same markdown files. Install the app from its site. | [Inkeep](https://github.com/inkeep/open-knowledge-skills) |
+| `open-knowledge` | Skills for [OpenKnowledge](https://openknowledge.ai), the editor where you and your agents work on the same markdown files, plus `okf-knowledge-base` for the Open Knowledge Format. Install the app from its site. | [Inkeep](https://github.com/inkeep/open-knowledge-skills) |
 
 ### Pick and choose
 

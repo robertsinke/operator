@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 · 2026-11-20
+
+- `open-knowledge` now includes the `okf-knowledge-base` skill (Open Knowledge Format), from the same pinned commit `6f27139`.
+
 ## 0.2.0 · 2026-11-19
 
 - Marketplace renamed to `operator` (repo `robertsinke/operator`). Install with `/plugin install second-brain@operator`.
