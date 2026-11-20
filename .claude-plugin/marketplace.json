@@ -16,12 +16,14 @@
     {
       "name": "icm-architect",
       "source": {
-        "source": "github",
-        "repo": "RinDig/icm-architect",
+        "source": "url",
+        "url": "https://github.com/RinDig/icm-architect.git",
         "sha": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c"
       },
       "strict": false,
-      "skills": ["./"],
+      "skills": [
+        "./"
+      ],
       "description": "Design a process, idea or body of knowledge into a workspace where the folder structure guides the agent. By RinDig.",
       "homepage": "https://github.com/RinDig/icm-architect",
       "license": "MIT",
@@ -30,8 +32,8 @@
     {
       "name": "task-management",
       "source": {
-        "source": "github",
-        "repo": "ttorres33/task-management",
+        "source": "url",
+        "url": "https://github.com/ttorres33/task-management.git",
         "sha": "71952bb7d6af22b5fd2a643256e40364db56ba74"
       },
       "description": "Markdown tasks with today, this-week and next-week views. By Teresa Torres.",
@@ -53,8 +55,8 @@
     {
       "name": "open-knowledge",
       "source": {
-        "source": "github",
-        "repo": "inkeep/open-knowledge-skills",
+        "source": "url",
+        "url": "https://github.com/inkeep/open-knowledge-skills.git",
         "sha": "6f2713963010ac24d6cf5c17cfda4876eb73defd"
       },
       "strict": false,

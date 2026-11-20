@@ -48,7 +48,7 @@ def main():
     changes = []
     for entry in market["plugins"]:
         src = entry["source"]
-        if not isinstance(src, dict) or src.get("source") not in ("github", "git-subdir") or "sha" not in src:
+        if not isinstance(src, dict) or src.get("source") not in ("github", "url", "git-subdir") or "sha" not in src:
             continue
         repo = src.get("repo") or src["url"].removeprefix("https://github.com/").removesuffix(".git")
         if only and entry["name"] not in only:
