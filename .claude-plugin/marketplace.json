@@ -57,7 +57,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/inkeep/open-knowledge-skills.git",
-        "sha": "6f2713963010ac24d6cf5c17cfda4876eb73defd"
+        "sha": "30eb01c901acdff9b117fa1fd65b31cf0d76f186"
       },
       "strict": false,
       "skills": [
