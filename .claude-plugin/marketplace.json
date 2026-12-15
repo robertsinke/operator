@@ -34,7 +34,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ttorres33/task-management.git",
-        "sha": "71952bb7d6af22b5fd2a643256e40364db56ba74"
+        "sha": "64e35bad5a68dc6634dd040e03e8b8093ed71a9c"
       },
       "description": "Markdown tasks with today, this-week and next-week views. By Teresa Torres.",
       "homepage": "https://github.com/ttorres33/task-management",
@@ -57,7 +57,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/inkeep/open-knowledge-skills.git",
-        "sha": "6f2713963010ac24d6cf5c17cfda4876eb73defd"
+        "sha": "30eb01c901acdff9b117fa1fd65b31cf0d76f186"
       },
       "strict": false,
       "skills": [
