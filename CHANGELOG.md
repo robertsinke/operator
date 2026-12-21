@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 · 2026-12-21
+
+- task-management: pinned to `64e35ba` ([changes](https://github.com/ttorres33/task-management/compare/71952bb7d6af...64e35bad5a68))
+- open-knowledge: pinned to `30eb01c` ([changes](https://github.com/inkeep/open-knowledge-skills/compare/6f2713963010...30eb01c901ac))
+
 ## 0.2.1 · 2026-11-20
 
 - `open-knowledge` now includes the `okf-knowledge-base` skill (Open Knowledge Format), from the same pinned commit `6f27139`.
